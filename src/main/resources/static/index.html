@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerenciador de Usuários</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Spring Tweet - Gerenciar Usuários</h1>
+
+    <a href="tweets.html" style="margin-bottom: 20px; display: block; text-align: center; font-size: 1.1em;">Ir para Gerenciar Tweets &rarr;</a>
+
+    <div id="message-container"></div>
+
+    <div id="message-container"></div>
+
+    <div class="form-container">
+        <form id="user-form">
+            <input type="hidden" id="userId-hidden">
+            
+            <label for="userId">User ID (Nome de Login):</label>
+            <input type="text" id="userId" placeholder="ex: Luan" required>
+            
+            <label for="password">Senha:</label>
+            <input type="password" id="password" placeholder="Minimo 4 caracteres" required>
+            
+            <label for="screenName">Nome de Tela:</label>
+            <input type="text" id="screenName" placeholder="ex: Aluno Luan" required>
+            
+            <label for="bio">Bio:</label>
+            <textarea id="bio" placeholder="Fale sobre você"></textarea>
+            
+            <label for="profileImage">URL da Imagem de Perfil:</label>
+            <input type="text" id="profileImage" placeholder="ex: Viagem.jpg">
+
+            <label for="following">Seguindo:</label>
+            <input type="text" id="following" placeholder="ex: admin, puc">
+
+            <label for="role">Função:</label>
+            <select id="role">
+                <option value="USER">Usuário (USER)</option>
+                <option value="ADMIN">Administrador (ADMIN)</option>
+            </select>
+            
+            <div class="form-buttons">
+                <button type="submit" id="submit-button">Criar Usuário</button>
+                <button type="button" id="clear-button">Limpar Formulário</button>
+            </div>
+        </form>
+    </div>
+
+    <h2>Usuários Cadastrados</h2>
+    <div id="user-list-container">
+        </div>
+
+    <script src="users.js"></script>
+</body>
+</html>

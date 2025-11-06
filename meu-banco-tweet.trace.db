@@ -1,0 +1,24 @@
+2025-11-06 19:59:54.904868-03:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "[*]PASSWORD"; expected "PREPARE"; SQL statement:
+PASSWORD [42001-232]
+2025-11-06 20:00:11.010212-03:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "[*]USER_ID"; expected "UPDATE"; SQL statement:
+USER_ID [42001-232]
+2025-11-06 20:00:15.261335-03:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "[*]USER_ID BIO"; expected "UPDATE"; SQL statement:
+USER_ID BIO [42001-232]
+2025-11-06 20:02:23.832035-03:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "[*]PASSWORD"; expected "PREPARE"; SQL statement:
+PASSWORD [42001-232]
+2025-11-06 20:02:24.745396-03:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "[*]PASSWORD"; expected "PREPARE"; SQL statement:
+PASSWORD [42001-232]
+2025-11-06 20:02:26.613976-03:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "[*]PASSWORD"; expected "PREPARE"; SQL statement:
+PASSWORD [42001-232]
+2025-11-06 20:02:32.246816-03:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "[*]PASSWORD ROLE"; expected "PREPARE"; SQL statement:
+PASSWORD ROLE [42001-232]
+2025-11-06 20:02:34.770159-03:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "[*]ROLE"; expected "ROLLBACK, REVOKE, RUNSCRIPT, RELEASE, REFRESH"; SQL statement:
+ROLE [42001-232]

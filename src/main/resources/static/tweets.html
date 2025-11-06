@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerenciador de Tweets</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Spring Tweet - Gerenciar Tweets</h1>
+    <a href="index.html" style="margin-bottom: 20px; display: block;">&larr; Voltar para Gerenciar Usuários</a>
+
+    <div id="message-container"></div>
+
+    <div class="form-container">
+        <form id="tweet-form">
+            <input type="hidden" id="tweetId-hidden">
+            
+            <label for="content">Conteúdo do Tweet:</label>
+            <textarea id="content" placeholder="O que está acontecendo?" required></textarea>
+            
+            <label for="userId">ID do Usuário (Quem está postando?):</label>
+            <input type="text" id="userId" placeholder="ex: Luan (deve ser um ID de usuário existente)" required>
+            
+            <div class="form-buttons">
+                <button type="submit" id="submit-button">Criar Tweet</button>
+                <button type="button" id="clear-button">Limpar</button>
+            </div>
+        </form>
+    </div>
+
+    <h2>Tweets Postados</h2>
+    <div id="tweet-list-container">
+        </div>
+
+    <script src="tweets.js"></script>
+</body>
+</html>
