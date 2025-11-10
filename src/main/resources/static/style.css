@@ -127,3 +127,31 @@ h1, h2 {
     border: 1px solid #f5c6cb;
     display: block;
 }
+#login-container {
+    display: flex; /* Começa visível */
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+#login-form h2 {
+    text-align: center;
+    margin-top: 0;
+}
+
+.login-btn {
+    background-color: #007bff;
+    color: white;
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#login-message-container {
+    margin-top: 15px;
+    text-align: center;
+    font-weight: bold;
+}

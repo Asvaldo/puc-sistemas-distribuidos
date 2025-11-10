@@ -1,5 +1,6 @@
 package br.pucgoias.sistemasdistribuidos.tweet_api.model;
 
+import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
@@ -46,6 +47,7 @@ public class Tweet {
      * Esta anotação cria a chave estrangeira 'user_id' na tabela TWEET.
      */
     @ManyToOne
-    @JoinColumn(name = "user_id") 
-    private User user;
+    @JoinColumn(name = "user_id")
+    @JsonIgnoreProperties("tweets")
+    private AppUser user;
 }

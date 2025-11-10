@@ -2,7 +2,7 @@ package br.pucgoias.sistemasdistribuidos.tweet_api.controller;
 
 import br.pucgoias.sistemasdistribuidos.tweet_api.model.Tweet;
 import br.pucgoias.sistemasdistribuidos.tweet_api.repository.TweetRepository;
-import br.pucgoias.sistemasdistribuidos.tweet_api.repository.UserRepository; 
+import br.pucgoias.sistemasdistribuidos.tweet_api.repository.AppUserRepository; 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
@@ -14,7 +14,7 @@ import java.util.List;
  * Controller REST para gerenciar operações de CRUD para Tweets.
  * Expõe endpoints para /api/v1/tweets.
  *
- * @author Luan Passarinho (substitua pelo seu nome)
+ * @author Luan Passarinho
  * @version 1.0
  */
 @RestController
@@ -25,7 +25,7 @@ public class TweetController {
     private TweetRepository tweetRepository;
     
     @Autowired 
-    private UserRepository userRepository;
+    private AppUserRepository userRepository;
 
     /**
      * RF07 - Lista todos os tweets postados no sistema.
@@ -56,7 +56,7 @@ public class TweetController {
         // Garante que o usuário existe no banco antes de salvar o tweet
         boolean userExists = userRepository.existsById(tweet.getUser().getUserId());
         if (!userExists) {
-            return ResponseEntity.notFound().build(); // 404 Not Found (usuário não encontrado)
+            return ResponseEntity.notFound().build(); // 404 Not Found
         }
         
         // Define a hora da postagem no servidor

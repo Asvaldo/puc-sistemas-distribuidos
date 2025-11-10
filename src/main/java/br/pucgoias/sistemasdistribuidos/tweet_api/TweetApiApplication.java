@@ -1,6 +1,5 @@
 package br.pucgoias.sistemasdistribuidos.tweet_api;
 
-import java.net.URI;
 import org.springframework.boot.context.event.ApplicationReadyEvent;
 import org.springframework.context.ApplicationListener;
 import org.springframework.context.annotation.Bean;

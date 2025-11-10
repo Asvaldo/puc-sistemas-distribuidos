@@ -1,5 +1,8 @@
 package br.pucgoias.sistemasdistribuidos.tweet_api.model;
 
+import jakarta.persistence.CascadeType;
+import jakarta.persistence.FetchType;
+import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 import jakarta.persistence.Entity;
 import jakarta.persistence.EnumType;
 import jakarta.persistence.Enumerated;
@@ -23,7 +26,7 @@ import java.util.List;
 @AllArgsConstructor 
 @Entity 
 @Table(name = "users") 
-public class User {
+public class AppUser {
 
     /**
      * Chave primária do usuário. É uma String (nome de login)[cite: 27].
@@ -70,6 +73,7 @@ public class User {
      * Relacionamento: Um usuário pode ter muitos tweets[cite: 26, 30].
      * 'mappedBy = "user"' indica que a classe Tweet gerencia a chave estrangeira.
      */
-    @OneToMany(mappedBy = "user")
+    @OneToMany(mappedBy = "user", cascade = CascadeType.ALL, orphanRemoval = true, fetch = FetchType.LAZY)
+    @JsonIgnoreProperties("user")
     private List<Tweet> tweets;
 }
